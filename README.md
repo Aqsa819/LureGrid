@@ -1,3 +1,4 @@
+<img width="1817" height="831" alt="Screenshot 2026-06-30 115941" src="https://github.com/user-attachments/assets/6bffd26f-b70a-4558-bdc4-e6d0543f9173" />
 # 🛡️ LureGrid — IoT Telnet Honeypot & Threat Intel Dashboard
 
 LureGrid is a lightweight Telnet honeypot that simulates a vulnerable IoT device to lure, log, and analyze real-world attacker behavior. It captures login attempts, credentials, and post-login commands, then visualizes the data on a live dashboard.
@@ -63,6 +64,13 @@ streamlit run dashboard/app.py
 ```
 
 ## Sample Output
+
+<img width="1817" height="831" alt="Screenshot 2026-06-30 115941" src="https://github.com/user-attachments/assets/6bffd26f-b70a-4558-bdc4-e6d0543f9173" />
+
+
+
+<img width="1797" height="878" alt="Screenshot 2026-06-30 120046" src="https://github.com/user-attachments/assets/aa561f44-ba5b-4702-8964-38ea45fa0f83" />
+
 
 ```
 [ATTACK] 45.155.205.233 -> user='admin' pass='12345' (Russia/Moscow)
